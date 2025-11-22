@@ -46,9 +46,6 @@ specify --help
 ## **Step 2 — Initialize Project**
 
 ```bash
-mkdir todo-spec-sdd
-cd todo-spec-sdd
-git init
 specify init . --ai cursor-agent
 ```
 
